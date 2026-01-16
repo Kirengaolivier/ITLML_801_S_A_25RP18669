@@ -1,5 +1,5 @@
 1. Project Title
-Heart Disease Risk Prediction Web Application
+- Heart Disease Risk Prediction Web Application
 
 2. Objective
 - Predict the risk/severity of heart disease based on 13 patient features.
